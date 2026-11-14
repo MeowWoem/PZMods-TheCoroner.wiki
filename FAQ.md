@@ -1,0 +1,45 @@
+# FAQ & Troubleshooting
+
+### I don't see the Coroner submenu.
+Right-click **the table or the corpse itself**. Check the mod is enabled for this save.
+
+### "Perform an autopsy" is greyed out.
+Hover it: the tooltip says why. Usually one of these:
+- **too dark**: light a lamp nearby or hold a lit flashlight;
+- the **torso is still dressed** (the tooltip lists the clothes);
+- no **scalpel**, no **forceps / tweezers / needle holder**, or no **rib tool** (bone saw, bolt cutters or a saw);
+- the body was **already autopsied**;
+- someone else is doing it (multiplayer).
+
+### I can't place the body on the table.
+The table must be **at least 2 tiles long**, with **nothing standing on it and no items on it**, and with no other body on it.
+
+### My hands shake way too much.
+Normal at low First Aid. Take [[beta blockers|Autopsy-Mini-Game#beta-blockers]], rest, avoid panic, pain and alcohol. Server owners can lower the tremor in the [[sandbox options|Sandbox-Options]].
+
+### I can't conclude the time of death.
+Your range is **too vague** (shown in red). Narrow it: by default the upper bound can be at most 6× the lower bound. Each body accepts only **one** estimate per character.
+
+### No thermometer anywhere.
+Containers opened before you installed the mod won't have the new loot. Try a hospital morgue, or [[craft a digital thermometer|Crafting-Recipes#digital-thermometer]].
+
+### I ate an organ and now I'm sick / dying.
+It was rotten, raw or **infected**. Check the body for a **bite** before eating, and the organ's tooltip at First Aid 6. Cook your organs. Or better: don't eat them.
+
+### The body on my table never disappears.
+On purpose: bodies on an autopsy table are protected from the game's corpse cleanup. Take it off the table and it becomes a normal corpse again.
+
+### Can I add the mod to an existing save?
+Yes. Only the loot of already visited areas is missing.
+
+### Can I remove the mod from a save?
+The mod's items will disappear; morgue drawers stay as normal vanilla containers. **Make a backup first**: it has not been fully tested.
+
+### Zombies respawn in buildings I cleared.
+Not related to this mod (it never spawns or revives zombies).
+
+## Reporting a bug
+"ERROR" alone doesn't let me fix anything. Please post on the [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3838129476) or [open an issue](https://github.com/MeowWoem/PZMods-TheCoroner/issues) with:
+- your **`console.txt`** (in `C:\Users\<you>\Zomboid\`), or at least the lines mentioning **TCA**;
+- your **game version** (42.x), **singleplayer or multiplayer**, **new or existing save**;
+- your **mod list** and **what you were doing** when it happened.

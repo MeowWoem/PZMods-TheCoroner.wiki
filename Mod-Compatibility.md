@@ -1,0 +1,63 @@
+# Mod Compatibility
+
+Compatibility code is built into The Coroner and only runs when the other mod is enabled. Nothing to install separately.
+
+| Mod | Status |
+|---|---|
+| [Wounds Overhaul](#wounds-overhaul) | Supported |
+| [TooltipLib](#tooltiplib) | Supported |
+| [Wound Expansion](#wound-expansion) | Supported |
+| [Casualties Undead](#casualties-undead) | Supported |
+| [The Only Cure](#the-only-cure) | Supported |
+| [NPC mods](#npc-mods) (Bandits, Project A-Life...) | Not tested yet |
+
+## Wounds Overhaul
+Its **"Practise on the body"** option is moved into the **Coroner** submenu, so all corpse-related actions are in one place.
+
+## TooltipLib
+The mod's extra tooltip lines (organs, chest plate, spent bullets, beta blockers) are registered as a TooltipLib provider instead of hooking the tooltip directly.
+
+## Wound Expansion
+Its wounds, conditions and scars on a **dead player** show up in the [[external examination|External-Examination]] (Wounds tab). The subtler ones need a higher First Aid level:
+
+| First Aid | Findings |
+|---|---|
+| 0 | Abrasion, small puncture wound, avulsion, frostbite (mild, blistered, severe), bruise, wound infested with maggots, tourniquet, scars (old scar, bite scar, burn scar) |
+| 3 | Sprain, dislocated joint, swelling, inflamed wound, necrotic tissue, embedded debris, poorly stitched wound, reopened wound |
+| 6 | Signs of concussion, old joint damage, nerve damage, internal bleeding, signs of sepsis |
+
+- New causes of death: **Blood loss** (internal bleeding) and **Sepsis**.
+- Zombies and morgue bodies can carry Wound Expansion injuries too.
+- Wound Expansion skin marks (scars, sling, compression bandage, iodine, tourniquet) are shown on the 3D body.
+
+## Casualties Undead
+On a **dead player**:
+
+| First Aid | Findings |
+|---|---|
+| 0 | Amputations (open, cauterized or healed stump), missing limbs, prostheses, missing eyes, tourniquet, injection marks |
+| 3 | Broken ribs, infected wound, necrotic tissue, tourniquet pressure injury, extreme pallor (massive blood loss), signs of hypothermia or heatstroke |
+| 6 | Collapsed lung, bleeding inside the skull, signs of concussion, compartment syndrome, signs of organ failure, signs of overdose, signs of sepsis |
+
+- New causes of death: **Blood loss**, **Sepsis**, **Exposure** (cold or heat), **Overdose**, **Organ failure**.
+- **Diseased organs**: organs damaged before death (heart, lungs, liver, kidneys, gut) keep their lesions when harvested. The tooltip shows *Diseased (n)* from First Aid 3, and diseased organs are refused by recipes that need a healthy organ (catgut, bladder canteen).
+- **Amputated limbs are hidden** on the 3D body of the examination and autopsy windows.
+- Its **"Dissect corpse"** option is hidden: the autopsy replaces it.
+- Zombies and morgue bodies can show its injuries and causes of death (but never amputations).
+
+## The Only Cure
+On a **dead player**: amputated arms (hand, forearm, upper arm), the **state of the stump** (open, cauterized or healed), **prostheses** and **tourniquets** show up in the examination, and amputated limbs are hidden on the 3D body. Dying with an open stump gives the cause **Blood loss**.
+
+> Casualties Undead and The Only Cure are not compatible with each other (their own choice): use one or the other.
+
+## Missing body parts
+With an amputation mod, the examination adapts:
+- **rigor** is tested on the other arm, or on a leg when both arms are missing (*Leg stiffness*); impossible if no limb is left;
+- the **eye** test moves to the remaining eye; impossible if both are missing;
+- on an amputated limb, only the highest missing part keeps its wound marker (*Missing (amputated)*).
+
+## NPC mods
+Bandits, Project A-Life and other NPC mods are **not tested yet**. Dedicated support is planned. Feedback and bug reports are very welcome (see [[FAQ|FAQ#reporting-a-bug]]).
+
+## For modders
+Other wound or medical mods can plug into The Coroner through a provider API in `TCA_Wounds.lua` (`TCA.Wounds.registerProvider{ ... }`): record wounds at death, add wound types with their First Aid level and detection chance, add causes of death, organ lesions, and worn items to keep on the 3D body. Look at `TCA_Compat_WoundExpansion.lua` for a complete example, or get in touch.
