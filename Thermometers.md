@@ -7,7 +7,7 @@ Two models: the **mercury [[thermometer|Items#thermometer]]** and the rarer **[[
 | On a body (exam) | hold 3 s | hold 1 s |
 | On the living | slow | about 3× faster |
 | Power | none | battery, about 50 readings |
-| Found | morgues, hospitals, clinics, doctors, labs, university | rare (morgues, medical storage); [[craftable|Crafting-Recipes#digital-thermometer]] |
+| Found | morgues, hospitals, clinics, doctors, labs, university | rare (morgues, medical storage); [craftable](Crafting-Recipes#digital-thermometer) |
 
 ## On a body
 During the [[external examination|External-Examination]], hold the thermometer under the armpit: you read the **body temperature** and the **room temperature**. Comparing both is one of the best clues for a recent death.

@@ -35,7 +35,7 @@ Bottle of preserving fluid used to make [[specimen jars|Crafting-Recipes#specime
 | Scalpel | Y incision, organ attachments |
 | Needle holder, forged forceps, tweezers | Opening the skin |
 | Bolt cutters, saw, small saw, hacksaw, crude saw | Ribs (if you have no bone saw) |
-| Beta Blockers | [[Steadier hands|Autopsy-Mini-Game#beta-blockers]] during the autopsy |
+| Beta Blockers | [Steadier hands](Autopsy-Mini-Game#beta-blockers) during the autopsy |
 | Battery | Oscillating bone saw, digital thermometer |
 
 ## Organs

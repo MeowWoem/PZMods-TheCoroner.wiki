@@ -19,7 +19,7 @@ Organs are always **fully consumed** by a recipe.
 ## Cut Up Chest Plate
 | | |
 |---|---|
-| **Inputs** | 1 [[Chest plate|Items#chest-plate]] + a saw, small saw ([[bone saw|Items#bone-saw]] included) or crude saw (kept) |
+| **Inputs** | 1 [Chest plate](Items#chest-plate) + a saw, small saw ([bone saw](Items#bone-saw) included) or crude saw (kept) |
 | **Output** | **2 Human Bones** + **6 Small Animal Bones** |
 | **Category / XP** | Carving · Carving +5 |
 | **Notes** | Can be done in hand or from the floor |
@@ -47,7 +47,7 @@ A **Human Bone** is accepted by **every vanilla recipe that takes an Animal Bone
 | | |
 |---|---|
 | **Inputs** | 1 **Bladder** + scissors or a sharp knife (kept) + 1 Leather Strips + 1 Twine |
-| **Output** | 1 **[[Bladder Canteen|Items#bladder-canteen]]** (0.5 L, wearable) |
+| **Output** | 1 **[Bladder Canteen](Items#bladder-canteen)** (0.5 L, wearable) |
 | **Category / XP** | Tailoring · Tailoring +15 |
 | **Condition** | Bladder **not infected**, decomposition level 1 or less, **no damage at all** |
 
@@ -58,7 +58,7 @@ One recipe per organ and per preservative: *Preserve Heart in Alcohol*, *Preserv
 |---|---|
 | **Inputs** | 1 organ + 1 Empty Jar + 1 Jar Lid + any container holding **0.5 L** of preservative |
 | **Alcohol** | Rubbing alcohol, vodka, gin, rum, whiskey, scotch, tequila or brandy · organ decomposition level **1 or less** |
-| **Formalin** | [[Formalin|Items#formalin]] · organ decomposition level **2 or less** (fixes tissue better) |
+| **Formalin** | [Formalin](Items#formalin) · organ decomposition level **2 or less** (fixes tissue better) |
 | **Category / XP** | Medical · First Aid +5 |
 
 | Organ(s) | Result |
@@ -78,7 +78,7 @@ One recipe per organ and per preservative: *Preserve Heart in Alcohol*, *Preserv
 |---|---|
 | **Skill** | Electrical 2 |
 | **Inputs** | a screwdriver (kept) + 1 small electronic device (any item tagged *misc electronic*) + 2 Electronics Scrap + 1 Electric Wire + 1 Duct Tape **or** Glue |
-| **Output** | 1 **[[Digital thermometer|Items#digital-thermometer]]**, without battery charge |
+| **Output** | 1 **[Digital thermometer](Items#digital-thermometer)**, without battery charge |
 | **Category / XP** | Electrical · Electrical +8 |
 
 ## Morgue Drawers (build menu)

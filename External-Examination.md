@@ -9,7 +9,7 @@ Each marker is a gesture: hover it to see what to do, then click and hold.
 
 | Clue | Gesture | What you can read |
 |---|---|---|
-| **Temperature** | Hold the [[thermometer|Thermometers]] under the armpit without moving (3 s, 1 s with the digital one) | Body temperature and room temperature |
+| **Temperature** | Hold the [thermometer](Thermometers) under the armpit without moving (3 s, 1 s with the digital one) | Body temperature and room temperature |
 | **Eyes** | Hold the click on the eye to lift the eyelid | Clear → slightly hazy → cloudy with a black band → opaque, sunken |
 | **Jaw stiffness** | Grab the chin and pull down | Rigor mortis, from *Supple* to *Complete rigor* |
 | **Arm stiffness** | Grab the hand and pull up | Same, on the limbs |

@@ -20,10 +20,10 @@ Two options stay at the root of the menu: the **morgue drawer refrigeration swit
 
 | Activity | Required | Optional / better |
 |---|---|---|
-| [[Place a corpse on a table|Autopsy-Table]] | A table at least 2 tiles long, cleared of objects and items | |
-| [[Autopsy|Autopsy-Mini-Game]] | Scalpel, forceps / tweezers / needle holder, a rib tool, light, torso undressed | [[Bone saw|Items#bone-saw]], [[oscillating bone saw|Items#oscillating-bone-saw]], [[beta blockers|Autopsy-Mini-Game#beta-blockers]] |
-| [[External examination|External-Examination]] | Light | A [[thermometer|Thermometers]] (needed for the temperature clue), [[forensic books|Forensic-Books]] |
-| [[Morgue drawers|Morgue-Drawers]] cold | Power (grid or generator), switch turned on | |
+| [Place a corpse on a table](Autopsy-Table) | A table at least 2 tiles long, cleared of objects and items | |
+| [Autopsy](Autopsy-Mini-Game) | Scalpel, forceps / tweezers / needle holder, a rib tool, light, torso undressed | [Bone saw](Items#bone-saw), [oscillating bone saw](Items#oscillating-bone-saw), [beta blockers](Autopsy-Mini-Game#beta-blockers) |
+| [External examination](External-Examination) | Light | A [thermometer](Thermometers) (needed for the temperature clue), [forensic books](Forensic-Books) |
+| [Morgue drawers](Morgue-Drawers) cold | Power (grid or generator), switch turned on | |
 
 ## Typical session
 1. Kill a zombie (or find a body). Every hit it took was recorded: weapon type, body part, caliber for firearms.

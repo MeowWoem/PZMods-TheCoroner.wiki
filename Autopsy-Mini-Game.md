@@ -43,8 +43,8 @@ Grip the **edge of the incision** with the forceps and **pull gently outward**, 
 
 | Tool | How to use | Notes |
 |---|---|---|
-| **[[Oscillating bone saw|Items#oscillating-bone-saw]]** | Click a marker and **hold the saw in place** (0.3 s) | Best tool. Needs a charged battery (one charge per rib). More forgiving, **×1.5 XP** |
-| **[[Bone saw|Items#bone-saw]]** | Click a marker and **saw up and down** | Short strokes, more forgiving, only 10 % chance to cut yourself when slipping, **×1.5 XP** |
+| **[Oscillating bone saw](Items#oscillating-bone-saw)** | Click a marker and **hold the saw in place** (0.3 s) | Best tool. Needs a charged battery (one charge per rib). More forgiving, **×1.5 XP** |
+| **[Bone saw](Items#bone-saw)** | Click a marker and **saw up and down** | Short strokes, more forgiving, only 10 % chance to cut yourself when slipping, **×1.5 XP** |
 | **Bolt cutters** | Click a marker and **hold** | Hold time: 1.5 s, shorter with high Strength (min 0.5 s). Can slip off the rib |
 | **Any saw** (saw, small saw, hacksaw, crude saw) | Click a marker and **saw up and down** | Long strokes, 35 % chance to cut yourself when slipping |
 
