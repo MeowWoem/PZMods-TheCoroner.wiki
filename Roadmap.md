@@ -11,4 +11,5 @@ Planned features, no promised dates. Suggestions are welcome on the [Workshop pa
 ## Mod compatibility
 - **Cannibalism mods**: support for *HarvestZ's Cannibalism* and *Cannibalism in Zombie Apocalypse*.
 - **Zombie Virus Vaccine**: support.
+- **Hardship: Mortality**: support.
 - **NPC mods** (Bandits, Project A-Life...).
