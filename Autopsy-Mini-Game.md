@@ -5,7 +5,7 @@
 ## Requirements
 - **Light** nearby (lamp or lit flashlight).
 - The **torso must be undressed**: the tooltip lists what the body is still wearing.
-- A **scalpel** (`Base.Scalpel`).
+- A **scalpel**, or failing that another [incision blade](#incision-blades) (straight razor, sharp knife, machete). The organ attachments always need a scalpel.
 - **Forceps**: needle holder, forged forceps or tweezers.
 - A **rib tool** (see [Ribs](#3-ribs)).
 - Only **one player at a time** per body in multiplayer.
@@ -17,6 +17,7 @@ Your hands shake during the incision, the rib cut and the organ attachments. The
 - your **First Aid** level (the higher, the steadier);
 - your **moodles**: panic, drunkenness, tiredness, pain and exhaustion all make it worse;
 - your **profession**: doctors and nurses get steadier hands;
+- the **blade** used for the incision (see [Incision blades](#incision-blades));
 - **beta blockers** (see below);
 - the sandbox **tremor multiplier**.
 
@@ -27,11 +28,31 @@ The vanilla **Beta Blockers** pills steady your hands: by default **−50 % trem
 
 ## The steps
 
-### 1. Y incision (scalpel)
+### 1. Y incision (scalpel or another blade)
 Click the **green dot**, hold and **follow the dotted line**. Three cuts: left shoulder to sternum, right shoulder to sternum, then down to the lower abdomen.
 - Accuracy is measured all along the cut.
 - Going off the line or slipping can cut your hand.
-- XP depends on accuracy.
+- XP depends on accuracy and on the blade.
+
+#### Incision blades
+No scalpel? The incision can be done with a cruder blade. When you carry several, the best group is used, and within a group the sharpest blade.
+
+| Blade | Examples | Hand tremor | Path width | Risks | XP |
+|---|---|---|---|---|---|
+| **Scalpel** | Scalpel | normal | normal | none | ×1 |
+| **Fine blade** | Straight Razor, Paring Knife, Fillet Knife, Pocket Knife, Steak Knife, Butterfly Knife, Sushi Knife... | +10 % | −5 % | skin tears a little more easily | ×0.75 |
+| **Knife** | Kitchen Knife, Hunting Knife, any sharp knife, stone knives, shivs | +25 % | −15 % | ragged edges; a slip can **nick an organ** (30 %) or **cut your hand deeply** (15 %) | ×0.5 |
+| **Machete** | Machete, Crude Machete | +40 % | −25 % | very ragged edges; organ nick 50 %, deep cut 35 % | ×0.5 |
+
+- **Ragged edges**: the skin tears more easily at the next step (opening the skin with forceps).
+- **Nicked organs**: a slip low on the vertical cut can nick the **stomach**, **intestines** or **bladder**. The damage stays on the organ when you remove it.
+- **Deep cut**: instead of a small cut, your hand gets a deep wound.
+- **Wear**: every blade except the scalpel loses condition during the incision.
+- **Dull blades** (the scalpel too) make everything worse: more tremor, narrower path, higher risks. Stone and flint blades count as *crude*, like a half-dull blade.
+- **Butchering** reduces all these penalties (by half at level 10), but not the XP penalty.
+- **Not accepted**: swords and katanas (too long for a controlled cut), scissors, disposable razors, ice picks, butter knives.
+
+Modded blades tagged as sharp knives are usually accepted automatically. Other mods can declare their own blades (see [For modders](Mod-Compatibility#for-modders)).
 
 ### 2. Opening the skin (forceps)
 Grip the **edge of the incision** with the forceps and **pull gently outward**, one side then the other.
@@ -74,12 +95,16 @@ Cutting next to an attachment, or pulling too fast, **damages the organ** (*Dama
 #### Bullets
 Bullets that hit the torso or pelvis may still be inside the body (about 60 % of them). They end up in the organs: when you remove an organ that holds one, you get a **[[Spent Bullet|Items#spent-bullet]]** (caliber in the tooltip). Bullets to the head are lost (no cranial autopsy yet).
 
+With [Wounds Overhaul](Mod-Compatibility#wounds-overhaul), bullets already taken out with its *Take out a bullet* practice are not found again during the autopsy, and the other way around.
+
 ## Autopsy report
 At the end, a report grades your work (for information only, no reward):
 - incision accuracy,
 - skin tears,
 - organ damage,
 - hand cuts,
+- incision edges (with a cruder blade),
+- organs nicked by the incision,
 - **score out of 100**: *Exemplary work*, *Good work*, *Acceptable work*, *Sloppy work* or *Butchery*.
 
 ## XP

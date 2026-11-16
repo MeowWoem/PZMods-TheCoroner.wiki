@@ -4,7 +4,7 @@ Compatibility code is built into The Coroner and only runs when the other mod is
 
 | Mod | Status |
 |---|---|
-| [Wounds Overhaul](#wounds-overhaul) | Supported |
+| [Wounds Overhaul](#wounds-overhaul) | Supported (injuries, causes of death, organs, bullets, blood typing) |
 | [TooltipLib](#tooltiplib) | Supported |
 | [Wound Expansion](#wound-expansion) | Supported |
 | [Casualties Undead](#casualties-undead) | Supported |
@@ -12,7 +12,19 @@ Compatibility code is built into The Coroner and only runs when the other mod is
 | [NPC mods](#npc-mods) (Bandits, Project A-Life...) | Not tested yet |
 
 ## Wounds Overhaul
-Its **"Practise on the body"** option is moved into the **Coroner** submenu, so all corpse-related actions are in one place.
+- Its **"Practise on the body"** option is moved into the **Coroner** submenu, so all corpse-related actions are in one place.
+- Its injuries on a **dead player** show up in the [external examination](External-Examination) (Wounds tab):
+
+| First Aid | Findings |
+|---|---|
+| 0 | Open fracture (bone through the skin), third-degree burn, skin graft, sutured wound, tourniquet |
+| 3 | Poorly stitched wound, extreme pallor (massive blood loss) |
+| 6 | Signs of sepsis, signs of overdose |
+
+- New causes of death: **Blood loss**, **Sepsis** and **Overdose**.
+- **Diseased organs**: a liver or kidneys damaged by drugs or alcohol keep their lesions when harvested (*Diseased (n)* in the tooltip from First Aid 3).
+- **Bullets**: bullets taken out with its *Take out a bullet* practice are not found again during the autopsy, and bullets recovered during the autopsy can no longer be taken out with its practice.
+- **[[Blood typing|Blood-Typing]]**: its Blood Typing Kit can determine a corpse's blood group from the Coroner submenu. A dead player keeps the blood group they had while alive.
 
 ## TooltipLib
 The mod's extra tooltip lines (organs, chest plate, spent bullets, beta blockers) are registered as a TooltipLib provider instead of hooking the tooltip directly.
@@ -61,3 +73,9 @@ Bandits, Project A-Life and other NPC mods are **not tested yet**. Dedicated sup
 
 ## For modders
 Other wound or medical mods can plug into The Coroner through a provider API in `TCA_Wounds.lua` (`TCA.Wounds.registerProvider{ ... }`): record wounds at death, add wound types with their First Aid level and detection chance, add causes of death, organ lesions, and worn items to keep on the 3D body. Look at `TCA_Compat_WoundExpansion.lua` for a complete example, or get in touch.
+
+**Incision blades**: modded blades with the `SharpKnife` tag (or slashing small blades) are accepted automatically. To place a blade in a specific group, or to forbid it:
+```lua
+TCA.Autopsy.registerIncisionBlade("MyMod.SurgicalKnife", "scalpel");
+```
+Groups: `"scalpel"`, `"fine"`, `"knife"`, `"large"`, or `"none"` to refuse the item. The first argument is the full type (`Module.Item`) or the short type.

@@ -6,7 +6,7 @@ The whole point: train **First Aid** on the dead instead of on yourself. All XP 
 
 | Activity | XP |
 |---|---|
-| **Y incision** (complete) | 10 to 50, depending on accuracy |
+| **Y incision** (complete) | 10 to 50, depending on accuracy (×0.75 with a fine blade, ×0.5 with a knife or machete) |
 | **Opening the skin** | 5 |
 | **Each rib** | 1.5 (×1.5 with a bone saw or oscillating bone saw) |
 | **Chest plate** | 2 |

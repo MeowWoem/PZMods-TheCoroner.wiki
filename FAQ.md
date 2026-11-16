@@ -7,12 +7,18 @@ Right-click **the table or the corpse itself**. Check the mod is enabled for thi
 Hover it: the tooltip says why. Usually one of these:
 - **too dark**: light a lamp nearby or hold a lit flashlight;
 - the **torso is still dressed** (the tooltip lists the clothes);
-- no **scalpel**, no **forceps / tweezers / needle holder**, or no **rib tool** (bone saw, bolt cutters or a saw);
+- no **blade** for the incision (scalpel, straight razor, sharp knife or machete; swords and scissors don't work), no **forceps / tweezers / needle holder**, or no **rib tool** (bone saw, bolt cutters or a saw);
 - the body was **already autopsied**;
 - someone else is doing it (multiplayer).
 
 ### I can't place the body on the table.
 The table must be **at least 2 tiles long**, with **nothing standing on it and no items on it**, and with no other body on it.
+
+### The autopsy window is too small (or too big).
+Go to **Options → Mods → The Coroner** and change the window size. See [[Mod Options|Mod-Options]].
+
+### I have no scalpel.
+Use a straight razor, a sharp knife or a machete for the incision. It works, but it's harder and riskier. See [[Incision blades|Autopsy-Mini-Game#incision-blades]]. You still need a scalpel for the organs.
 
 ### My hands shake way too much.
 Normal at low First Aid. Take [[beta blockers|Autopsy-Mini-Game#beta-blockers]], rest, avoid panic, pain and alcohol. Server owners can lower the tremor in the [[sandbox options|Sandbox-Options]].

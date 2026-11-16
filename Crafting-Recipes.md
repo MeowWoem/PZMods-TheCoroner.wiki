@@ -35,7 +35,7 @@ A **Human Bone** is accepted by **every vanilla recipe that takes an Animal Bone
 | **Category** | Cooking |
 | **Condition** | Liver **not in advanced decomposition** (level 2 or less) |
 
-## Make Catgut
+## Make Catgut (Sinew Thread)
 | | |
 |---|---|
 | **Inputs** | 1 **Intestines** + a sharp knife (kept, not dull) |
@@ -63,15 +63,15 @@ One recipe per organ and per preservative: *Preserve Heart in Alcohol*, *Preserv
 
 | Organ(s) | Result |
 |---|---|
-| Heart | Heart Specimen |
-| Left or right lung | Lung Specimen |
-| Liver | Liver Specimen |
-| Stomach | Stomach Specimen |
-| Intestines | Intestines Specimen |
-| Pancreas | Pancreas Specimen |
-| Left or right kidney | Kidney Specimen |
-| Spleen | Spleen Specimen |
-| Bladder | Bladder Specimen |
+| Heart | Specimen Jar - Heart |
+| Left or right lung | Specimen Jar - Lung |
+| Liver | Specimen Jar - Liver |
+| Stomach | Specimen Jar - Stomach |
+| Intestines | Specimen Jar - Intestines |
+| Pancreas | Specimen Jar - Pancreas |
+| Left or right kidney | Specimen Jar - Kidney |
+| Spleen | Specimen Jar - Spleen |
+| Bladder | Specimen Jar - Bladder |
 
 ## Digital Thermometer
 | | |

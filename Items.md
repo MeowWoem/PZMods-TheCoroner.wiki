@@ -33,10 +33,12 @@ Bottle of preserving fluid used to make [[specimen jars|Crafting-Recipes#specime
 | Item | Used for |
 |---|---|
 | Scalpel | Y incision, organ attachments |
+| Straight razor, sharp knives, machetes | Y incision without a scalpel ([cruder, riskier](Autopsy-Mini-Game#incision-blades)) |
 | Needle holder, forged forceps, tweezers | Opening the skin |
 | Bolt cutters, saw, small saw, hacksaw, crude saw | Ribs (if you have no bone saw) |
 | Beta Blockers | [Steadier hands](Autopsy-Mini-Game#beta-blockers) during the autopsy |
 | Battery | Oscillating bone saw, digital thermometer |
+| Blood Typing Kit ([Wounds Overhaul](Mod-Compatibility#wounds-overhaul)) | [Blood typing](Blood-Typing) of a corpse |
 
 ## Organs
 Harvested during the [[autopsy|Autopsy-Mini-Game]]. They are **food** (raw meat, dangerous uncooked) that rots, can be cooked, used as **fishing lure** or chum, composted once rotten, and **can be infected**. See [[Organs as Food|Organs-and-Food]].
@@ -90,15 +92,15 @@ Organs preserved in alcohol or formalin. Decorative mementos.
 
 | | Item | ID | Weight |
 |---|---|---|---|
-| <img src="images/items/Item_TCA_Specimen_Heart.png" width="32"> | Heart Specimen | `TCA.Specimen_Heart` | 1.5 |
-| <img src="images/items/Item_TCA_Specimen_Lung.png" width="32"> | Lung Specimen | `TCA.Specimen_Lung` | 1.8 |
-| <img src="images/items/Item_TCA_Specimen_Liver.png" width="32"> | Liver Specimen | `TCA.Specimen_Liver` | 2.7 |
-| <img src="images/items/Item_TCA_Specimen_Stomach.png" width="32"> | Stomach Specimen | `TCA.Specimen_Stomach` | 1.4 |
-| <img src="images/items/Item_TCA_Specimen_Intestines.png" width="32"> | Intestines Specimen | `TCA.Specimen_Intestines` | 3.2 |
-| <img src="images/items/Item_TCA_Specimen_Pancreas.png" width="32"> | Pancreas Specimen | `TCA.Specimen_Pancreas` | 1.3 |
-| <img src="images/items/Item_TCA_Specimen_Kidney.png" width="32"> | Kidney Specimen | `TCA.Specimen_Kidney` | 1.35 |
-| <img src="images/items/Item_TCA_Specimen_Spleen.png" width="32"> | Spleen Specimen | `TCA.Specimen_Spleen` | 1.35 |
-| <img src="images/items/Item_TCA_Specimen_Bladder.png" width="32"> | Bladder Specimen | `TCA.Specimen_Bladder` | 1.25 |
+| <img src="images/items/Item_TCA_Specimen_Heart.png" width="32"> | Specimen Jar - Heart | `TCA.Specimen_Heart` | 1.5 |
+| <img src="images/items/Item_TCA_Specimen_Lung.png" width="32"> | Specimen Jar - Lung | `TCA.Specimen_Lung` | 1.8 |
+| <img src="images/items/Item_TCA_Specimen_Liver.png" width="32"> | Specimen Jar - Liver | `TCA.Specimen_Liver` | 2.7 |
+| <img src="images/items/Item_TCA_Specimen_Stomach.png" width="32"> | Specimen Jar - Stomach | `TCA.Specimen_Stomach` | 1.4 |
+| <img src="images/items/Item_TCA_Specimen_Intestines.png" width="32"> | Specimen Jar - Intestines | `TCA.Specimen_Intestines` | 3.2 |
+| <img src="images/items/Item_TCA_Specimen_Pancreas.png" width="32"> | Specimen Jar - Pancreas | `TCA.Specimen_Pancreas` | 1.3 |
+| <img src="images/items/Item_TCA_Specimen_Kidney.png" width="32"> | Specimen Jar - Kidney | `TCA.Specimen_Kidney` | 1.35 |
+| <img src="images/items/Item_TCA_Specimen_Spleen.png" width="32"> | Specimen Jar - Spleen | `TCA.Specimen_Spleen` | 1.35 |
+| <img src="images/items/Item_TCA_Specimen_Bladder.png" width="32"> | Specimen Jar - Bladder | `TCA.Specimen_Bladder` | 1.25 |
 
 ### Morgue drawers
 Built from the build menu. See [[Morgue Drawers|Morgue-Drawers]].

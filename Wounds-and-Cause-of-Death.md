@@ -40,9 +40,10 @@ Vanilla causes:
 - Natural death
 
 Added by compatible mods:
-- Blood loss (Wound Expansion, Casualties Undead, The Only Cure)
-- Sepsis (Wound Expansion, Casualties Undead)
-- Exposure (cold or heat), Overdose, Organ failure (Casualties Undead)
+- Blood loss (Wound Expansion, Casualties Undead, The Only Cure, Wounds Overhaul)
+- Sepsis (Wound Expansion, Casualties Undead, Wounds Overhaul)
+- Overdose (Casualties Undead, Wounds Overhaul)
+- Exposure (cold or heat), Organ failure (Casualties Undead)
 
 Tips:
 - A bite alone means **infection**.

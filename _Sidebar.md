@@ -14,12 +14,14 @@
 - [[Morgue Drawers|Morgue-Drawers]]
 - [[First Aid Training|First-Aid-Training]]
 - [[Forensic Books|Forensic-Books]]
+- [[Blood Typing|Blood-Typing]]
 
 **Reference**
 - [[Items]]
 - [[Crafting Recipes|Crafting-Recipes]]
 - [[Loot Locations|Loot-Locations]]
 - [[Sandbox Options|Sandbox-Options]]
+- [[Mod Options|Mod-Options]]
 - [[Mod Compatibility|Mod-Compatibility]]
 - [[Multiplayer]]
 
