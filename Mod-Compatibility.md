@@ -12,6 +12,7 @@ Compatibility code is built into The Coroner and only runs when the other mod is
 | [HarvestZ's Cannibalism](#cannibalism-mods) | Supported |
 | [Cannibalism in Zombie Apocalypse](#cannibalism-mods) | Supported |
 | [Zombie Virus Vaccine](#zombie-virus-vaccine) | First patch |
+| [Necroa](#necroa) | Supported |
 | [NPC mods](#npc-mods) (Bandits, Project A-Life...) | Not tested yet |
 
 ## Wounds Overhaul
@@ -85,6 +86,9 @@ With the sandbox option **Zombie Virus Vaccine: block its autopsy** (on by defau
 With the option **off**, Zombie Virus Vaccine works exactly as usual and The Coroner adds nothing to its menus.
 
 A message on the main menu lists these changes the first time both mods are enabled. A deeper integration is planned with the cranial autopsy (see [[Roadmap]]).
+
+## Necroa
+Necroa draws its zombie appearance with invisible worn items. The Coroner no longer treats them as clothing: they stay on the 3D body of the examination and autopsy windows, and they no longer block the autopsy (*the torso must be undressed*).
 
 ## Missing body parts
 With an amputation mod, the examination adapts:

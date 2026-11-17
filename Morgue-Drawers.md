@@ -7,6 +7,9 @@ The vanilla morgue drawers (found in hospital morgues) become **two refrigerated
 - Needs **electricity** (grid or a generator). Without power, the tooltip warns that the drawers won't cool down.
 - One switch for both drawers.
 
+## Who's in there?
+Hover a body in a drawer to see it **in 3D** next to its tooltip (can be turned off in [[Mod Options|Mod-Options]]).
+
 ## Why keep a body cold?
 A body in a **powered** drawer ages about **7× slower** (15 % of the normal speed):
 - it rots less, so you can autopsy it later and get fresher [[organs|Organs-and-Food]];

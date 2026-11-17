@@ -36,6 +36,9 @@ These are the rules used by the mod (also in the in-game [[cheat sheet|Forensic-
 - **Cold** slows rigor and decomposition: a body kept cold looks fresher than it is.
 - **Cross-check** the clues: each gives a range, keep where they overlap.
 
+### A body remembers where it has been
+The body temperature follows the body's real history: it cools down step by step with the air around it, wherever it was. A body found outside in the cold and carried into a warm room still reads cold for a while, and a body taken out of a powered [[morgue drawer|Morgue-Drawers]] reads as cold as the drawer kept it. Moving a body no longer makes it read as if it had always been in its new place.
+
 ## Concluding
 Drag the two ends of the **timeline** (from under 1 hour to 2 years) to set your range, then **Conclude**.
 - The range can't be too vague: by default the upper bound can be **at most 6× the lower bound** (e.g. "between 10 h and 60 h"). A range too wide shows *(too vague)* in red and can't be submitted.
