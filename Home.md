@@ -39,7 +39,7 @@ Examine bodies, estimate the time of death, find the cause of death, perform a h
 - [[Crafting Recipes|Crafting-Recipes]]
 - [[Loot Locations|Loot-Locations]]
 - [[Sandbox Options|Sandbox-Options]]
-- [[Mod Options (window size)|Mod-Options]]
+- [[Mod Options (window size, corpse preview)|Mod-Options]]
 - [[Mod Compatibility|Mod-Compatibility]]
 - [[Multiplayer & Servers|Multiplayer]]
 - [[FAQ & Troubleshooting|FAQ]]
