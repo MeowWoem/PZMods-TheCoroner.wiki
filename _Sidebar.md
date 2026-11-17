@@ -10,6 +10,7 @@
 - [[External Examination|External-Examination]]
 - [[Wounds & Cause of Death|Wounds-and-Cause-of-Death]]
 - [[Organs as Food|Organs-and-Food]]
+- [[Cannibalism]]
 - [[Thermometers]]
 - [[Morgue Drawers|Morgue-Drawers]]
 - [[First Aid Training|First-Aid-Training]]

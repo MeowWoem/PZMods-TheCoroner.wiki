@@ -20,6 +20,20 @@ Other XP:
 - [[Specimen jars|Crafting-Recipes#specimen-jars]]: First Aid +5.
 - Catgut and bladder canteen: Tailoring. Chest plate: Carving. Digital thermometer: Electrical. Morgue drawers: Metalworking and Electrical.
 
+## Diminishing returns
+The more experienced you are, the less you learn from repeating the same gestures. By default, all First Aid XP from the mod is:
+
+| First Aid | XP |
+|---|---|
+| 0 to 3 | 100 % |
+| 4 | 90 % |
+| 5 | 80 % |
+| 6 | 70 % |
+| 8 | 50 % |
+| 10 | 30 % |
+
+It never goes below 20 %. Both the starting level and the reduction per level can be changed in the [[sandbox options|Sandbox-Options]] (0 turns it off).
+
 ## Multipliers
 In the [[sandbox options|Sandbox-Options]]: a **global** multiplier and one per activity (**autopsy**, **time of death**, **cause of death**). They multiply each other (global × activity). 0 disables the XP.
 

@@ -11,6 +11,15 @@ Hover it: the tooltip says why. Usually one of these:
 - the body was **already autopsied**;
 - someone else is doing it (multiplayer).
 
+### I don't see the Coroner options on a body behind furniture.
+Since 1.0.9, bodies are found around the mouse cursor: point at the body itself, even if a table or a counter is in front of it.
+
+### Where did the Zombie Virus Vaccine autopsy go?
+It's replaced by **Coroner → Zombie Virus Vaccine** (blood samples and body parts). You can bring the original back with the sandbox option *Zombie Virus Vaccine: block its autopsy*. See [[Mod Compatibility|Mod-Compatibility#zombie-virus-vaccine]].
+
+### I ate an organ and now I feel terrible.
+That's the [[psychological effects|Cannibalism]] of eating human flesh. It gets easier with time... maybe too easy.
+
 ### I can't place the body on the table.
 The table must be **at least 2 tiles long**, with **nothing standing on it and no items on it**, and with no other body on it.
 

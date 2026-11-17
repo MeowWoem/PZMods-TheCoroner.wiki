@@ -73,6 +73,15 @@ One recipe per organ and per preservative: *Preserve Heart in Alcohol*, *Preserv
 | Spleen | Specimen Jar - Spleen |
 | Bladder | Specimen Jar - Bladder |
 
+## Convert Electric Shears into an Oscillating Saw
+| | |
+|---|---|
+| **Skill** | Electrical 5 |
+| **Inputs** | a screwdriver and a file (kept) + 1 **Electric Sheep Shears** + 1 Small Saw Blade **or** Hacksaw Blade + 2 Electronics Scrap + 1 Electric Wire + 2 Screws + 1 Duct Tape **or** Glue |
+| **Output** | 1 **[Oscillating bone saw](Items#oscillating-bone-saw)** |
+| **Category / XP** | Electrical · Electrical +15 |
+| **Notes** | The shears' battery charge carries over to the saw. Can be done on any surface |
+
 ## Digital Thermometer
 | | |
 |---|---|

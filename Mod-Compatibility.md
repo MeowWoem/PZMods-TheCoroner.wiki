@@ -9,6 +9,9 @@ Compatibility code is built into The Coroner and only runs when the other mod is
 | [Wound Expansion](#wound-expansion) | Supported |
 | [Casualties Undead](#casualties-undead) | Supported |
 | [The Only Cure](#the-only-cure) | Supported |
+| [HarvestZ's Cannibalism](#cannibalism-mods) | Supported |
+| [Cannibalism in Zombie Apocalypse](#cannibalism-mods) | Supported |
+| [Zombie Virus Vaccine](#zombie-virus-vaccine) | First patch |
 | [NPC mods](#npc-mods) (Bandits, Project A-Life...) | Not tested yet |
 
 ## Wounds Overhaul
@@ -61,6 +64,27 @@ On a **dead player**:
 On a **dead player**: amputated arms (hand, forearm, upper arm), the **state of the stump** (open, cauterized or healed), **prostheses** and **tourniquets** show up in the examination, and amputated limbs are hidden on the 3D body. Dying with an open stump gives the cause **Blood loss**.
 
 > Casualties Undead and The Only Cure are not compatible with each other (their own choice): use one or the other.
+
+## Cannibalism mods
+- **HarvestZ's Cannibalism**: The Coroner's organs count as **human meat** for its insanity system.
+- **Cannibalism in Zombie Apocalypse**: **cooked organs ease the cravings** of its cannibals.
+
+With either one active, The Coroner's own [[cannibalism|Cannibalism]] effects and Cannibal trait are turned off: that mod handles the consequences. If both are active, HarvestZ's Cannibalism takes priority.
+
+## Zombie Virus Vaccine
+First compatibility patch. Both mods have an "autopsy" on the same corpses, so The Coroner takes over Zombie Virus Vaccine's.
+
+With the sandbox option **Zombie Virus Vaccine: block its autopsy** (on by default):
+- Its autopsy options (on the ground and on its morgue table) and its *place corpse on the morgue table* option are **removed**.
+- They are replaced by **Coroner → Zombie Virus Vaccine**, on any corpse:
+  - **Collect Blood Samples**: same tools (mask, gloves, scalpel, forceps), chances, experience and options as Zombie Virus Vaccine, on the ground or on a table. Only fresh zombie corpses (under 12 hours by default), once per body.
+  - **Collect a Body Part**: brain, skull, teeth, large / regular / small bones. **Each once per body, and the body stays**. No more choosing between the brain and the skull: take the skull first and you get it with the brain inside. Requires blood samples first, the body lying **on a table**, a **scalpel** and **any saw**, including the [[bone saw|Items#bone-saw]] and the [[oscillating bone saw|Items#oscillating-bone-saw]].
+- Works on **any table**, including the ones already on the map.
+- A corpse already on its morgue table can still be removed, and the table cleaned.
+
+With the option **off**, Zombie Virus Vaccine works exactly as usual and The Coroner adds nothing to its menus.
+
+A message on the main menu lists these changes the first time both mods are enabled. A deeper integration is planned with the cranial autopsy (see [[Roadmap]]).
 
 ## Missing body parts
 With an amputation mod, the examination adapts:

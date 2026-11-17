@@ -22,7 +22,7 @@ Manual saw made for bone: shorter strokes, better guided blade, fewer injuries w
 ### Oscillating bone saw
 <img src="images/items/Item_TCA_BoneSawOscillating.png" width="48"> `TCA.BoneSawOscillating` · weight 1.2
 
-The best tool for the ribs: just hold it on each rib. Runs on a **battery** (one charge per rib, about 50 ribs per battery). Insert or remove the battery from its inventory menu. ×1.5 XP on the ribs.
+The best tool for the ribs: just hold it on each rib. Runs on a **battery** (one charge per rib, about 50 ribs per battery). Insert or remove the battery from its inventory menu. ×1.5 XP on the ribs. Can be [crafted](Crafting-Recipes#convert-electric-shears-into-an-oscillating-saw) from electric sheep shears (Electrical 5).
 
 ### Formalin
 <img src="images/items/Item_TCA_Formalin.png" width="48"> `TCA.Formalin` · weight 0.2 · 0.5 L

@@ -29,6 +29,11 @@ No infection when:
 - the sandbox option **Infected organs transmit the infection** is off;
 - zombie infection is disabled in Zombie Lore (transmission "none", or mortality "never").
 
+An infected organ cooked in a **stew, soup or stir fry** infects whoever eats the dish, even once it is shared out into bowls, and the dish shows **no poison icon**. See [[Cannibalism#organs-hidden-in-dishes|Cannibalism]].
+
+## Eating them has consequences
+Eating human flesh isn't free: see **[[Cannibalism]]** (stress, unhappiness, the Cannibal trait, organs hidden in dishes).
+
 ## Turning edibility off
 The sandbox option **Organs are edible** (on by default) removes the *Eat* option and the cooking recipes (stew, soup, stir fry). Organs can still be cooked, used for fishing and chum, and used in the mod's [[recipes|Crafting-Recipes]]. Restart the game or server after changing it on a running save.
 

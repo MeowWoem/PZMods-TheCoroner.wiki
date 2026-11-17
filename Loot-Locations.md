@@ -12,7 +12,7 @@ The mod adds its items to the vanilla loot tables. Higher weight = more common. 
 | **Oscillating bone saw** | Morgue tools (4), Medical storage (1) |
 | **Formalin** | Morgue chemicals (10 + 4), Testing lab (4), University science storage (4) |
 
-The oscillating bone saw often spawns with a partial battery charge.
+The oscillating bone saw often spawns with a partial battery charge. It can also be [crafted](Crafting-Recipes#convert-electric-shears-into-an-oscillating-saw) from electric sheep shears.
 
 ## Books
 

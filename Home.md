@@ -11,7 +11,7 @@ Examine bodies, estimate the time of death, find the cause of death, perform a h
 | **Workshop ID** | `3838129476` |
 | **Mod ID** | `thecoroner` |
 | **Game version** | Build 42 |
-| **Current version** | 1.0.8 |
+| **Current version** | 1.0.9 |
 | **Multiplayer** | Yes (hosted and dedicated servers) |
 | **Languages** | English, French, Spanish, Portuguese, Korean, Russian |
 | **Author** | Amenophis |
@@ -27,6 +27,7 @@ Examine bodies, estimate the time of death, find the cause of death, perform a h
 - [[External Examination & Time of Death|External-Examination]]: temperature, eyes, rigor, lividity, decomposition, insects
 - [[Wounds & Cause of Death|Wounds-and-Cause-of-Death]]
 - [[Organs as Food|Organs-and-Food]]
+- [[Cannibalism]]: psychological effects, the Cannibal trait, organs hidden in dishes
 - [[Thermometers]] (on the dead and on the living)
 - [[Morgue Drawers|Morgue-Drawers]]
 - [[First Aid Training (XP)|First-Aid-Training]]
