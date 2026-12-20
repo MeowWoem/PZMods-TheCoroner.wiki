@@ -15,7 +15,11 @@ Mods=thecoroner
 - **Autopsy**: **one player at a time** per body. Someone else trying gets *Someone else is already performing an autopsy on this body*. The lock is released when the player stops, disconnects, dies or walks away. Another player can then **resume** where the first one stopped.
 - Each removed organ is saved on the server right away: nothing is lost or duplicated on disconnect. You must stay within 4 tiles of the body.
 - **Taking another player's temperature** asks them for confirmation first.
-- **Blood typing**: each player gets their own reading (and can be wrong at low First Aid).
+- **Cranial autopsy** (1.1.0): one player at a time per body, like the torso autopsy.
+- **Drawing another player's blood** (1.1.0) asks them for confirmation first, each time. Server owners can turn it off in the [[sandbox options|Sandbox-Options]].
+- **Blood tests** (1.1.0): conclusions are written on the slide or the card, so they can be handed to someone else. The XP of a corpse's blood tests is shared: once a player has done a test perfectly, it gives nothing more to the others.
+- **Microscopes** (1.1.0): the focus setting and the dirt on the lens are shared.
+- **Blood typing** with the Wounds Overhaul kit: each player gets their own reading (and can be wrong at low First Aid).
 - **Window size** ([[Mod Options|Mod-Options]]) is a personal setting, not a server one.
 - **Morgue drawers**: the refrigeration switch is shared.
 - Debug options are reserved to admins in debug mode.

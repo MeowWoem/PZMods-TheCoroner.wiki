@@ -14,6 +14,24 @@ The mod adds its items to the vanilla loot tables. Higher weight = more common. 
 
 The oscillating bone saw often spawns with a partial battery charge. It can also be [crafted](Crafting-Recipes#convert-electric-shears-into-an-oscillating-saw) from electric sheep shears.
 
+## Blood analysis
+
+> **New in 1.1.0.** Supplies for the [[blood analysis|Blood-Analysis]] and [[blood typing|Blood-Typing]].
+
+| Where | Blood Collection Kit | Microscope Slides | Blood Stain | Blood Grouping Kit |
+|---|---|---|---|---|
+| **Testing lab** | 8 | 10 | 10 | 8 |
+| **Morgue tools** | 6 | 3 | 2 | 4 |
+| **Medical storage** | 4 | 4 | 2 | 3 |
+| **Army medical storage** | 4 | 2 | 2 | 4 |
+| **Clinics** | 4 | 2 | 1 | 2 |
+| **Nurse** | 4 | 1 | 1 | 2 |
+| **Doctor** | 3 | 1 | 1 | 1 |
+| **University science storage** | 1 | 8 | 4 | 2 |
+| **School lab** | | 8 | 3 | 1 |
+
+Everything except the Blood Grouping Kit can also be [crafted](Crafting-Recipes#blood-analysis). The needle used to make the collection kit is never found as loot.
+
 ## Books
 
 | Book | Medical office books | Medical bookstore | Medical library | Laboratory books |
@@ -30,4 +48,4 @@ The oscillating bone saw often spawns with a partial battery charge. It can also
 - Any **zombie** you kill is a candidate.
 
 ## Best spots
-Hospital **morgues** are by far the best place: thermometers, both bone saws, formalin and morgue drawers in one room. Then hospital storage rooms, clinics and university science buildings.
+Hospital **morgues** are by far the best place: thermometers, both bone saws, formalin and morgue drawers in one room. Then hospital storage rooms, clinics and university science buildings. For blood analysis supplies, look for **testing labs** first.

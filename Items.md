@@ -29,19 +29,66 @@ The best tool for the ribs: just hold it on each rib. Runs on a **battery** (one
 
 Bottle of preserving fluid used to make [[specimen jars|Crafting-Recipes#specimen-jars]]. **Deadly if you drink it.** The fluid can be poured into other containers like any vanilla liquid.
 
-### Vanilla tools used by the mod
+## Blood analysis
+
+> **New in 1.1.0.** See [[Blood Analysis|Blood-Analysis]] and [[Blood Typing|Blood-Typing]].
+
+### Blood Collection Kit
+<img src="images/items/Item_TCA_BloodDrawKit.png" width="48"> `TCA.BloodDrawKit` · weight 0.2 · 10 uses
+
+Needles and vacuum tubes, to draw blood from a corpse, yourself or another player. [Craftable](Crafting-Recipes#make-blood-collection-kit).
+
+### Blood Collection Needle
+<img src="images/items/Item_TCA_HypodermicNeedle.png" width="48"> `TCA.HypodermicNeedle` · weight 0.01
+
+Hollow steel needle, only used to make a blood collection kit. Never found as loot: it has to be [forged](Crafting-Recipes#forge-blood-collection-needle).
+
+### Box of Microscope Slides
+<img src="images/items/Item_TCA_SlideBox.png" width="48"> `TCA.SlideBox` · weight 0.2 · 20 uses
+
+One slide per blood smear. [Craftable](Crafting-Recipes#make-microscope-slides).
+
+### Blood Stain
+<img src="images/items/Item_TCA_BloodStain.png" width="48"> `TCA.BloodStain` · weight 0.3 · 20 uses
+
+Colors the blood cells so they can be told apart. [Craftable](Crafting-Recipes#make-blood-stain).
+
+### Blood Sample
+<img src="images/items/Item_TCA_BloodSample.png" width="48"> `TCA.BloodSample` · weight 0.02 · 3 doses
+
+A tube of blood. Its tooltip shows its code, where it comes from, the doses left, and a warning once the blood is degraded. Ruined after about 3 days.
+
+### Blood Smear Slide
+<img src="images/items/Item_TCA_BloodSmear.png" width="48"> `TCA.BloodSmear` · weight 0.01
+
+Can be examined at a microscope as many times as needed. Its tooltip shows the last conclusion and who gave it.
+
+### Blood Grouping Kit
+<img src="images/items/Item_TCA_BloodGroupKit.png" width="48"> `TCA.BloodGroupKit` · weight 0.3 · 10 uses
+
+Cards, reagents and sticks, with instructions to read. Loot only. Not to be confused with the Blood Typing Kit of Wounds Overhaul.
+
+### Blood Group Card
+<img src="images/items/Item_TCA_BloodGroupCard.png" width="48"> `TCA.BloodGroupCard` · weight 0.01
+
+A finished or unfinished [blood group test](Blood-Typing#blood-group-card). Can be read again at any time.
+
+## Vanilla tools used by the mod
 | Item | Used for |
 |---|---|
-| Scalpel | Y incision, organ attachments |
+| Scalpel | Y incision, organ attachments, [cranial autopsy](Cranial-Autopsy) |
 | Straight razor, sharp knives, machetes | Y incision without a scalpel ([cruder, riskier](Autopsy-Mini-Game#incision-blades)) |
-| Needle holder, forged forceps, tweezers | Opening the skin |
-| Bolt cutters, saw, small saw, hacksaw, crude saw | Ribs (if you have no bone saw) |
+| Needle holder, forged forceps, tweezers | Opening the skin, folding the scalp |
+| Bolt cutters, saw, small saw, hacksaw, crude saw | Ribs, and the skull except for bolt cutters (if you have no bone saw) |
+| Razors, charged electric sheep shears | [Shaving the head](Cranial-Autopsy#shaving-the-head) (1.1.0) |
+| Microscope | [Blood analysis](Blood-Analysis) (1.1.0) |
+| Alcohol wipes, cotton balls with alcohol | [Cleaning the microscope lens](Blood-Analysis#dirty-lens) (1.1.0) |
 | Beta Blockers | [Steadier hands](Autopsy-Mini-Game#beta-blockers) during the autopsy |
 | Battery | Oscillating bone saw, digital thermometer |
 | Blood Typing Kit ([Wounds Overhaul](Mod-Compatibility#wounds-overhaul)) | [Blood typing](Blood-Typing) of a corpse |
 
 ## Organs
-Harvested during the [[autopsy|Autopsy-Mini-Game]]. They are **food** (raw meat, dangerous uncooked) that rots, can be cooked, used as **fishing lure** or chum, composted once rotten, and **can be infected**. See [[Organs as Food|Organs-and-Food]].
+Harvested during the [[autopsy|Autopsy-Mini-Game]] (the brain: [[cranial autopsy|Cranial-Autopsy]], 1.1.0). They are **food** (raw meat, dangerous uncooked) that rots, can be cooked, used as **fishing lure** or chum, composted once rotten, and **can be infected**. See [[Organs as Food|Organs-and-Food]].
 
 | | Organ | ID | Weight | Hunger | Calories | Fresh / Rotten (days) |
 |---|---|---|---|---|---|---|
@@ -56,6 +103,7 @@ Harvested during the [[autopsy|Autopsy-Mini-Game]]. They are **food** (raw meat,
 | <img src="images/items/Item_TCA_Organ_kidney_l.png" width="32"> | Left kidney | `TCA.Organ_kidney_l` | 0.15 | −15 | 90 | 1 / 3 |
 | <img src="images/items/Item_TCA_Organ_spleen.png" width="32"> | Spleen | `TCA.Organ_spleen` | 0.15 | −15 | 95 | 1 / 3 |
 | <img src="images/items/Item_TCA_Organ_bladder.png" width="32"> | Bladder | `TCA.Organ_bladder` | 0.05 | −5 | 25 | 1 / 2 |
+| | Brain | `TCA.Organ_brain` | 1.4 | −35 | 200 | 2 / 4 |
 
 ### Organ tooltip
 Below the vanilla tooltip, organs show extra lines depending on your **First Aid** level:
@@ -70,6 +118,11 @@ Below the vanilla tooltip, organs show extra lines depending on your **First Aid
 
 The rib cage section removed during the autopsy. [[Saw it|Crafting-Recipes#cut-up-chest-plate]] into human bones.
 
+### Skull cap
+`TCA.SkullCap` · weight 0.3 · vanilla skull fragment icon
+
+Top of the skull, sawn off during the [[cranial autopsy|Cranial-Autopsy]] (1.1.0). No use in recipes for now.
+
 ### Human Bone
 `TCA.HumanBone` · weight 1.5 · vanilla bone icon
 
@@ -78,7 +131,7 @@ Works exactly like a vanilla **animal bone**: a small blunt weapon, and accepted
 ### Spent Bullet
 `TCA.SpentBullet` · weight 0.01
 
-Deformed projectile recovered from an organ. Its **caliber** is shown in the tooltip. Too deformed to be reused (but it is metal).
+Deformed projectile recovered from an organ, or from the brain. Its **caliber** is shown in the tooltip. Too deformed to be reused (but it is metal).
 
 ## Crafted items
 

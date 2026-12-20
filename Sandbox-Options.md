@@ -5,9 +5,10 @@ All options are on a dedicated **The Coroner** page of the sandbox settings. In 
 | Option | Default | Range | Effect |
 |---|---|---|---|
 | **First Aid XP multiplier (global)** | 1 | 0–10 | Multiplies all First Aid XP given by the mod |
-| **Autopsy XP multiplier** | 1 | 0–10 | Incision, skin, ribs, chest plate, organs (× global) |
+| **Autopsy XP multiplier** | 1 | 0–10 | Incision, skin, ribs, chest plate, organs, cranial autopsy (× global) |
 | **Time of death XP multiplier** | 1 | 0–10 | Correct time of death estimates (× global) |
 | **Cause of death XP multiplier** | 1 | 0–10 | Correct cause of death conclusions (× global) |
+| **Blood analysis XP multiplier** (1.1.0) | 1 | 0–10 | Blood smears, microscope conclusions and blood group cards (× global) |
 | **XP: reduction per First Aid level (%)** | 10 | 0–25 | Above the level below, each First Aid level reduces the mod's XP by this percentage (never below 20 %). 0 = no reduction. See [First Aid Training](First-Aid-Training#diminishing-returns) |
 | **XP: reduction starts after level** | 3 | 0–10 | Full XP up to this First Aid level |
 | **Hand tremor multiplier** | 1 | 0–3 | How much the hands shake during the autopsy. 0 = perfectly steady |
@@ -26,8 +27,10 @@ All options are on a dedicated **The Coroner** page of the sandbox settings. In 
 | **Zombie Virus Vaccine: block its autopsy** | on | | Only with Zombie Virus Vaccine. Replaces its autopsy with The Coroner's menu. See [Mod Compatibility](Mod-Compatibility#zombie-virus-vaccine) |
 | **Morgue drawers: corpse chance (%)** | 10 | 0–100 | Chance for each drawer to hold a body the first time it is loaded |
 | **Morgue drawers: infected corpse chance (%)** | 50 | 0–100 | Chance for such a body to be infected |
+| **Blood samples from living players** (1.1.0) | on | | Players can test their own blood, or that of a consenting player. Off: corpses only. See [Blood Analysis](Blood-Analysis#1-drawing-blood) |
+| **Side effects of blood draws** (1.1.0) | on | | A living person may feel unwell or faint after a blood draw, and more than 3 tubes in 24 hours causes weakness. See [Blood Analysis](Blood-Analysis#feeling-unwell) |
 
-Internal names (for `SandboxVars` / server files): `TheCoroner.XpMultiplier`, `AutopsyXpMultiplier`, `TimeOfDeathXpMultiplier`, `CauseOfDeathXpMultiplier`, `XpDiminishingPerLevel`, `XpDiminishingStartLevel`, `TremorMultiplier`, `BetaBlockerTremorReduction`, `BetaBlockerDuration`, `TimeOfDeathMaxRatio`, `OrgansEdible`, `OrgansInfectious`, `CannibalismEffects`, `CannibalismStrength`, `CannibalTrait`, `CannibalTraitMeals`, `HideOrgansInDishes`, `SuspicionFirstAid`, `SuspicionCooking`, `BlockZVVAutopsy`, `MorgueCorpseChance`, `MorgueCorpseInfectedChance`.
+Internal names (for `SandboxVars` / server files): `TheCoroner.XpMultiplier`, `AutopsyXpMultiplier`, `TimeOfDeathXpMultiplier`, `CauseOfDeathXpMultiplier`, `BloodXpMultiplier`, `XpDiminishingPerLevel`, `XpDiminishingStartLevel`, `TremorMultiplier`, `BetaBlockerTremorReduction`, `BetaBlockerDuration`, `TimeOfDeathMaxRatio`, `OrgansEdible`, `OrgansInfectious`, `CannibalismEffects`, `CannibalismStrength`, `CannibalTrait`, `CannibalTraitMeals`, `HideOrgansInDishes`, `SuspicionFirstAid`, `SuspicionCooking`, `BlockZVVAutopsy`, `MorgueCorpseChance`, `MorgueCorpseInfectedChance`, `LivingBloodTest`, `BloodDrawEffects`.
 
 Example in `<server>_SandboxVars.lua`:
 ```lua
@@ -36,6 +39,7 @@ TheCoroner = {
     AutopsyXpMultiplier = 1.0,
     TimeOfDeathXpMultiplier = 1.0,
     CauseOfDeathXpMultiplier = 1.0,
+    BloodXpMultiplier = 1.0,
     XpDiminishingPerLevel = 10,
     XpDiminishingStartLevel = 3,
     TremorMultiplier = 1.0,
@@ -54,5 +58,7 @@ TheCoroner = {
     BlockZVVAutopsy = true,
     MorgueCorpseChance = 10,
     MorgueCorpseInfectedChance = 50,
+    LivingBloodTest = true,
+    BloodDrawEffects = true,
 },
 ```

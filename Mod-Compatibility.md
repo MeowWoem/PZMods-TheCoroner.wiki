@@ -13,6 +13,7 @@ Compatibility code is built into The Coroner and only runs when the other mod is
 | [Cannibalism in Zombie Apocalypse](#cannibalism-mods) | Supported |
 | [Zombie Virus Vaccine](#zombie-virus-vaccine) | First patch |
 | [Necroa](#necroa) | Supported |
+| [Wigs And Fake Beards](#wigs-and-fake-beards) | Supported (1.1.0) |
 | [NPC mods](#npc-mods) (Bandits, Project A-Life...) | Not tested yet |
 
 ## Wounds Overhaul
@@ -28,7 +29,8 @@ Compatibility code is built into The Coroner and only runs when the other mod is
 - New causes of death: **Blood loss**, **Sepsis** and **Overdose**.
 - **Diseased organs**: a liver or kidneys damaged by drugs or alcohol keep their lesions when harvested (*Diseased (n)* in the tooltip from First Aid 3).
 - **Bullets**: bullets taken out with its *Take out a bullet* practice are not found again during the autopsy, and bullets recovered during the autopsy can no longer be taken out with its practice.
-- **[[Blood typing|Blood-Typing]]**: its Blood Typing Kit can determine a corpse's blood group from the Coroner submenu. A dead player keeps the blood group they had while alive.
+- **[[Blood typing|Blood-Typing]]**: its Blood Typing Kit can determine a corpse's blood group from the Coroner submenu. A dead player keeps the blood group they had while alive. From 1.1.0, both mods share the same blood group for living players too, and The Coroner has its [own test](Blood-Typing#blood-group-card).
+- **Septicemia** shows up in the [[blood analysis|Blood-Analysis]] (1.1.0), on the living and on the dead.
 
 ## TooltipLib
 The mod's extra tooltip lines (organs, chest plate, spent bullets, beta blockers) are registered as a TooltipLib provider instead of hooking the tooltip directly.
@@ -45,6 +47,7 @@ Its wounds, conditions and scars on a **dead player** show up in the [[external 
 - New causes of death: **Blood loss** (internal bleeding) and **Sepsis**.
 - Zombies and morgue bodies can carry Wound Expansion injuries too.
 - Wound Expansion skin marks (scars, sling, compression bandage, iodine, tourniquet) are shown on the 3D body.
+- **Septic fever** shows up as septicemia in the [[blood analysis|Blood-Analysis]] (1.1.0).
 
 ## Casualties Undead
 On a **dead player**:
@@ -60,6 +63,7 @@ On a **dead player**:
 - **Amputated limbs are hidden** on the 3D body of the examination and autopsy windows.
 - Its **"Dissect corpse"** option is hidden: the autopsy replaces it.
 - Zombies and morgue bodies can show its injuries and causes of death (but never amputations).
+- **Sepsis and septic shock** show up in the [[blood analysis|Blood-Analysis]] (1.1.0).
 
 ## The Only Cure
 On a **dead player**: amputated arms (hand, forearm, upper arm), the **state of the stump** (open, cauterized or healed), **prostheses** and **tourniquets** show up in the examination, and amputated limbs are hidden on the 3D body. Dying with an open stump gives the cause **Blood loss**.
@@ -83,12 +87,20 @@ With the sandbox option **Zombie Virus Vaccine: block its autopsy** (on by defau
 - Works on **any table**, including the ones already on the map.
 - A corpse already on its morgue table can still be removed, and the table cleaned.
 
+The [[cranial autopsy|Cranial-Autopsy]] (1.1.0) shares the same brain: it isn't available once the brain or the skull has been collected, and a brain removed with it leaves an empty skull to collect. It gives The Coroner's own Brain, not the brain item of Zombie Virus Vaccine.
+
 With the option **off**, Zombie Virus Vaccine works exactly as usual and The Coroner adds nothing to its menus.
 
-A message on the main menu lists these changes the first time both mods are enabled. A deeper integration is planned with the cranial autopsy (see [[Roadmap]]).
+A message on the main menu lists these changes the first time both mods are enabled. A deeper integration is planned (see [[Roadmap]]).
 
 ## Necroa
 Necroa draws its zombie appearance with invisible worn items. The Coroner no longer treats them as clothing: they stay on the 3D body of the examination and autopsy windows, and they no longer block the autopsy (*the torso must be undressed*).
+
+## Wigs And Fake Beards
+
+> **New in 1.1.0.**
+
+The head has to be shaved before a [[cranial autopsy|Cranial-Autopsy]]. With Wigs And Fake Beards, The Coroner's *Shave the head* option steps aside: use that mod's hair collection option, with a razor or shears, and keep the hair. It also works on a body lying on a table. A wig worn by the body has to be taken off first.
 
 ## Missing body parts
 With an amputation mod, the examination adapts:
@@ -101,6 +113,8 @@ Bandits, Project A-Life and other NPC mods are **not tested yet**. Dedicated sup
 
 ## For modders
 Other wound or medical mods can plug into The Coroner through a provider API in `TCA_Wounds.lua` (`TCA.Wounds.registerProvider{ ... }`): record wounds at death, add wound types with their First Aid level and detection chance, add causes of death, organ lesions, and worn items to keep on the 3D body. Look at `TCA_Compat_WoundExpansion.lua` for a complete example, or get in touch.
+
+**Septicemia** (1.1.0): add an optional `sepsisLevel(character)` function to your provider, returning a number from 0 to 1, and the septicemia of your mod shows up in the [[blood analysis|Blood-Analysis]].
 
 **Incision blades**: modded blades with the `SharpKnife` tag (or slashing small blades) are accepted automatically. To place a blade in a specific group, or to forbid it:
 ```lua

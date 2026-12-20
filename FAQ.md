@@ -11,6 +11,21 @@ Hover it: the tooltip says why. Usually one of these:
 - the body was **already autopsied**;
 - someone else is doing it (multiplayer).
 
+### "Perform a cranial autopsy" is greyed out.
+Same as above, hover it. The **head must be uncovered and shaved**, and the skull needs a **saw**: bolt cutters don't work. See [[Cranial Autopsy|Cranial-Autopsy]] (1.1.0).
+
+### How do I know if someone is infected?
+Draw some blood and look at it under a microscope: see [[Blood Analysis|Blood-Analysis]] (1.1.0). A very recent infection can go unnoticed, so test again later.
+
+### The microscope shows nothing but a blur, or spots everywhere.
+Turn the **mouse wheel** or use the side bar to focus. Spots that don't move with the slide are on the **lens**: clean it with an alcohol wipe or a cotton ball with alcohol.
+
+### Was my blood test right?
+The game never says so. It only tells you about your handling mistakes. When in doubt, prepare another slide or another card.
+
+### My character fainted after a blood draw.
+That can happen with **Fear of Blood** when standing. Sit down first. See [[Feeling unwell|Blood-Analysis#feeling-unwell]].
+
 ### I don't see the Coroner options on a body behind furniture.
 Since 1.0.9, bodies are found around the mouse cursor: point at the body itself, even if a table or a counter is in front of it.
 
@@ -22,6 +37,9 @@ That's the [[psychological effects|Cannibalism]] of eating human flesh. It gets 
 
 ### I can't place the body on the table.
 The table must be **at least 2 tiles long**, with **nothing standing on it and no items on it**, and with no other body on it.
+
+### I can't grab the body lying on the table.
+Use **Coroner → Remove corpse from table**. The vanilla *Grab Corpse* is refused on a table since 1.0.11, because it could duplicate the body.
 
 ### The autopsy window is too small (or too big).
 Go to **Options → Mods → The Coroner** and change the window size. See [[Mod Options|Mod-Options]].

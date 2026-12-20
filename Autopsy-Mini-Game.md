@@ -2,6 +2,8 @@
 
 **Coroner → Perform an autopsy** on a body lying on a [[table|Autopsy-Table]].
 
+This page covers the **torso**. For the head, see [[Cranial Autopsy|Cranial-Autopsy]].
+
 ## Requirements
 - **Light** nearby (lamp or lit flashlight).
 - The **torso must be undressed**: the tooltip lists what the body is still wearing.
@@ -93,7 +95,7 @@ For each organ:
 Cutting next to an attachment, or pulling too fast, **damages the organ** (*Damaged (n)*). Damage stays on the organ item and matters for some [[recipes|Crafting-Recipes]].
 
 #### Bullets
-Bullets that hit the torso or pelvis may still be inside the body (about 60 % of them). They end up in the organs: when you remove an organ that holds one, you get a **[[Spent Bullet|Items#spent-bullet]]** (caliber in the tooltip). Bullets to the head are lost (no cranial autopsy yet).
+Bullets that hit the torso or pelvis may still be inside the body (about 60 % of them). They end up in the organs: when you remove an organ that holds one, you get a **[[Spent Bullet|Items#spent-bullet]]** (caliber in the tooltip). Bullets to the head are recovered with the [[cranial autopsy|Cranial-Autopsy]] (1.1.0).
 
 With [Wounds Overhaul](Mod-Compatibility#wounds-overhaul), bullets already taken out with its *Take out a bullet* practice are not found again during the autopsy, and the other way around.
 

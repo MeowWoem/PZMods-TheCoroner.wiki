@@ -7,6 +7,7 @@
 **Gameplay**
 - [[Autopsy Table|Autopsy-Table]]
 - [[Autopsy Mini-Game|Autopsy-Mini-Game]]
+- [[Cranial Autopsy|Cranial-Autopsy]]
 - [[External Examination|External-Examination]]
 - [[Wounds & Cause of Death|Wounds-and-Cause-of-Death]]
 - [[Organs as Food|Organs-and-Food]]
@@ -15,6 +16,7 @@
 - [[Morgue Drawers|Morgue-Drawers]]
 - [[First Aid Training|First-Aid-Training]]
 - [[Forensic Books|Forensic-Books]]
+- [[Blood Analysis|Blood-Analysis]]
 - [[Blood Typing|Blood-Typing]]
 
 **Reference**

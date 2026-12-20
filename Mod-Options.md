@@ -4,7 +4,7 @@ Personal settings, in **Options → Mods → The Coroner**. Unlike the [[sandbox
 
 | Option | Default | Choices | Effect |
 |---|---|---|---|
-| **Window size (autopsy, examination)** | Auto | Auto, 100 %, 125 %, 150 %, 175 %, 200 %, 250 % | Size of the autopsy and examination windows |
+| **Window size (autopsy, examination)** | Auto | Auto, 100 %, 125 %, 150 %, 175 %, 200 %, 250 % | Size of the autopsy and examination windows, and of the cranial autopsy and blood test windows (1.1.0) |
 | **Larger text in larger windows** | on | on / off | From 130 %, the windows use the next font size up (two sizes up from 175 %) |
 | **Corpse preview in tooltips** | on | on / off | Shows a 3D preview of a corpse when you hover it in an inventory or a container |
 

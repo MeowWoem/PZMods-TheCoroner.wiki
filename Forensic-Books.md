@@ -10,6 +10,8 @@ The [[external examination|External-Examination]] window has a **Cheat sheet** w
 
 Locked chapters show which book or level unlocks them.
 
+Reading **book I** also teaches your character what an **infected cell** looks like under the microscope, without waiting for First Aid 4. See [[Blood Analysis|Blood-Analysis#knowing-what-to-look-for]] (1.1.0).
+
 The books are found in medical bookstores, medical libraries, doctor's offices and laboratories (book I is the most common, book III the rarest). See [[Loot Locations|Loot-Locations]].
 
 The content of the cheat sheet is summarized in [[External Examination|External-Examination#forensic-rules-of-thumb]].

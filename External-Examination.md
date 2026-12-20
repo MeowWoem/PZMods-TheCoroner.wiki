@@ -47,3 +47,6 @@ Drag the two ends of the **timeline** (from under 1 hour to 2 years) to set your
 
 ## Harvesting maggots
 On a body with maggots (small, medium or large), **Coroner → Harvest maggots** gives vanilla **Maggots** (3, 5 or 8 depending on the stage). Once per body. Good for fishing.
+
+## Drawing blood
+The same submenu lets you take a **blood sample** from the body: see [[Blood Analysis|Blood-Analysis]] (1.1.0).

@@ -14,6 +14,8 @@ The table must be **clear**: no object standing on it and no items lying on it. 
 ## Taking it off
 **Coroner → Remove corpse from table**: your character takes the body out with the vanilla animation and **keeps dragging it**. Exam and autopsy progress stay on the body.
 
+The vanilla **Grab Corpse** option is refused on a body lying on a table: use **Remove corpse from table** instead.
+
 ## A body on a table doesn't disappear
 A corpse lying on an autopsy table is **never removed by the game's corpse cleanup** (the "Hours for corpse removal" setting). It keeps rotting normally, but it stays there until you take it off. Once off the table, it is a normal corpse again.
 

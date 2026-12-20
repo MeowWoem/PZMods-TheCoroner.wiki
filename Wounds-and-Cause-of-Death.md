@@ -20,7 +20,7 @@ What you see depends on your **First Aid** level:
 | 5 | Weapons correctly **identified** |
 | 6 | **Before / after death**: a wound made while alive has bled and is surrounded by bruising |
 
-A **bite** shows a red warning: the body was infected and **its organs are deadly** (unless infectious organs are disabled in the [[sandbox options|Sandbox-Options]]).
+A **bite** shows a red warning: the body was infected and **its organs are deadly** (unless infectious organs are disabled in the [[sandbox options|Sandbox-Options]]). No bite found? A [[blood analysis|Blood-Analysis]] (1.1.0) can still reveal the infection.
 
 Missing limbs and eyes are taken into account (see [[Mod Compatibility|Mod-Compatibility]]).
 

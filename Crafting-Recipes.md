@@ -90,6 +90,44 @@ One recipe per organ and per preservative: *Preserve Heart in Alcohol*, *Preserv
 | **Output** | 1 **[Digital thermometer](Items#digital-thermometer)**, without battery charge |
 | **Category / XP** | Electrical · Electrical +8 |
 
+## Blood analysis
+
+> **New in 1.1.0.** Every supply of the [[blood analysis|Blood-Analysis]] can be made from scratch. No magazine needed: only the skill counts. Everything comes out full.
+
+### Forge Blood Collection Needle
+| | |
+|---|---|
+| **Skill** | Blacksmithing 7, at a forge |
+| **Inputs** | 1 piece of steel (`Base.SteelPiece`) + 1 charcoal + a ball-peen hammer, metalworking pliers, a small punch set and small files (kept, light wear) |
+| **Output** | 1 **[Blood Collection Needle](Items#blood-collection-needle)** |
+| **XP** | Blacksmithing +45 |
+
+### Make Blood Collection Kit
+| | |
+|---|---|
+| **Skill** | Glassmaking 4 |
+| **Inputs** | 1 **Blood Collection Needle** + 1 Leather Strips + 2 uses of a ceramic crucible with molten glass + a glassblowing pipe and pliers (kept) |
+| **Output** | 1 **[Blood Collection Kit](Items#blood-collection-kit)** (10 uses) |
+| **Category / XP** | Medical · Glassmaking +60 |
+
+### Make Microscope Slides
+| | From molten glass | From a glass pane |
+|---|---|---|
+| **Skill** | Glassmaking 2 | none |
+| **Inputs** | 1 use of a ceramic crucible with molten glass + a glassblowing pipe and pliers (kept) | 1 glass pane (`Base.GlassPanel`) + a file or small files (kept, light wear) |
+| **Output** | 1 **[Box of Microscope Slides](Items#box-of-microscope-slides)** (20 uses) | same |
+| **Category / XP** | Medical · Glassmaking +45 | Medical · Glassmaking +10 |
+
+### Make Blood Stain
+| | From ink | From berries |
+|---|---|---|
+| **Skill** | First Aid 2 | First Aid 2 |
+| **Inputs** | 2 pens (any color) + 0.2 L of rubbing alcohol or strong alcohol + 1 empty glass bottle or jar | 10 berries or violets (rotten ones work) + 0.3 L of water + 1 empty glass bottle or jar |
+| **Output** | 1 **[Blood Stain](Items#blood-stain)** (20 uses) | same |
+| **Category / XP** | Medical · First Aid +5 | Medical · First Aid +5 |
+
+The Blood Grouping Kit can't be crafted.
+
 ## Morgue Drawers (build menu)
 | | |
 |---|---|

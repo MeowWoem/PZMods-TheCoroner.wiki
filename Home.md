@@ -11,7 +11,7 @@ Examine bodies, estimate the time of death, find the cause of death, perform a h
 | **Workshop ID** | `3838129476` |
 | **Mod ID** | `thecoroner` |
 | **Game version** | Build 42 |
-| **Current version** | 1.0.10 |
+| **Current version** | 1.0.11 |
 | **Multiplayer** | Yes (hosted and dedicated servers) |
 | **Languages** | English, French, Spanish, Portuguese, Korean, Russian |
 | **Author** | Amenophis |
@@ -24,6 +24,7 @@ Examine bodies, estimate the time of death, find the cause of death, perform a h
 ## Gameplay guides
 - [[Placing a Corpse on a Table|Autopsy-Table]]
 - [[Autopsy Mini-Game|Autopsy-Mini-Game]]: Y incision, skin, ribs, chest plate, 11 organs
+- [[Cranial Autopsy|Cranial-Autopsy]]: scalp, skull, brain, bullets in the head
 - [[External Examination & Time of Death|External-Examination]]: temperature, eyes, rigor, lividity, decomposition, insects
 - [[Wounds & Cause of Death|Wounds-and-Cause-of-Death]]
 - [[Organs as Food|Organs-and-Food]]
@@ -32,7 +33,8 @@ Examine bodies, estimate the time of death, find the cause of death, perform a h
 - [[Morgue Drawers|Morgue-Drawers]]
 - [[First Aid Training (XP)|First-Aid-Training]]
 - [[Forensic Books & Cheat Sheet|Forensic-Books]]
-- [[Blood Typing|Blood-Typing]] (with Wounds Overhaul)
+- [[Blood Analysis|Blood-Analysis]]: blood samples, slides and microscope, to find an infection
+- [[Blood Typing|Blood-Typing]]: blood group cards, or the Wounds Overhaul kit
 
 ## Reference
 - [[Items]]

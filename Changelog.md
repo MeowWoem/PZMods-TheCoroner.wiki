@@ -2,6 +2,13 @@
 
 Newest first. The same changelog ships with the mod (`ChangeLog.txt`, read by *Mod Alert and Update System*).
 
+## v1.0.11 (2026-11-25)
+
+**Fixed**
+
+- Multiplayer: the autopsy sounds were heard by every player on the server, at full volume and wherever they were. They are now only heard by the player doing the autopsy
+- A corpse could be duplicated by using the vanilla "Grab Corpse" on a body lying on a table, then "Remove corpse from table" (the copy kept the same organs and time of death XP). "Grab Corpse" is now refused on a body lying on a table, with a message pointing to the Coroner option, and moving a body can no longer leave a copy behind
+
 ## v1.0.10 (2026-11-17)
 
 **Added**
